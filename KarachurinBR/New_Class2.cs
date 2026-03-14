@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KarachurinBR
 {
-    internal class New_Class
+    internal class New_Class2
     {
     }
 }
