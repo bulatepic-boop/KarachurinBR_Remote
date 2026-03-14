@@ -1,2 +1,2 @@
 ﻿Console.WriteLine("Hello, World!");
-// Карачурин Булат Рамилевич, Ам-1-24
+//solve task2
